@@ -1,8 +1,8 @@
 {
-  "surum": 2026122801,
+  "surum": 2026122802,
   "_aciklama": [
     "Tum adresler MASTER + VARYANT + GERCEK VIDEO SEGMENTI indirilerek dogrulandi.",
-    "Ilk 23 kanal: 25.07.2026. Haber/Belgesel eklentileri: 03.08.2026. TVNET ve GZT adresleri yenilendi: 24.10.2026. TV360 ve TV 24: 28.12.2026.",
+    "Ilk 23 kanal: 25.07.2026. Haber/Belgesel eklentileri: 03.08.2026. TVNET ve GZT adresleri yenilendi: 24.10.2026. TV360 ve TV 24: 28.12.2026. Tele 1 kaldirildi (resmi adres 09.09.2026'dan beri donuk kayit donduruyor).",
     "surum = YYYYAAGGNN. Liste her degistiginde artirilmali: uygulamayla gelen ve internetten inen listeden surumu buyuk olan kullanilir.",
     "resolver alanlari:",
     "  direct = 'url' dogrudan oynatilir",
@@ -37,7 +37,6 @@
     { "id": "ahaber",         "name": "A Haber",         "group": "Haber",                            "resolver": "token", "referer": "https://www.ahaber.com.tr/", "url": "https://securevideotoken.tmgrup.com.tr/webtv/secure?url=https%3A%2F%2Ftrkvz.daioncdn.net%2Fahaber%2Fahaber.m3u8%3Fapp%3Dweb" },
     { "id": "bloomberght",    "name": "Bloomberg HT",    "group": "Haber",                            "referer": "https://www.bloomberght.com/", "url": "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?ce=3" },
     { "id": "tv24",           "name": "TV 24",           "group": "Haber",                            "referer": "https://www.yirmidort.tv/", "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8" },
-    { "id": "tele1",          "name": "Tele 1",          "group": "Haber",                            "referer": "https://tele1.com.tr/", "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8" },
     { "id": "tvnet",          "name": "TVNET",           "group": "Haber",                            "referer": "https://www.tvnet.com.tr/", "url": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8" },
     { "id": "gzt",            "name": "GZT",             "group": "Haber",                            "referer": "https://www.gzt.com/", "url": "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8" },
     { "id": "flashhaber",     "name": "Flash Haber",     "group": "Haber",                            "referer": "https://www.flashhaber.com.tr/", "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8" },
